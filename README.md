@@ -1,6 +1,6 @@
 I like computers, particularly when they're doing something they weren't originally intended to do.
 
-Currently interested in systems programming, cybersecurity, and autonomous software agents.
+Currently interested in software engineering, cybersecurity, and agentic systems.
 
 **B.S.** Computer Science  
 **M.S.** Information Systems Security · 2027
